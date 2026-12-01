@@ -149,6 +149,20 @@
     details .body{display:block}
   }
   .steps div{font-size:12px}
+  /* 맞춤 목록 (사무실 편집 · 링크 전송) */
+  .cust-banner{background:#eef4fb;border:1px solid #c9d8ea;border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:14px}
+  .editpanel{border:2px dashed var(--navy);border-radius:10px;padding:12px;margin:0 0 14px;background:#fbfcfe}
+  .editpanel h3{margin:0 0 6px}
+  .editpanel .row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+  .editpanel input[type=text]{flex:1 1 180px;font:inherit;font-size:14px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#FFF2CC}
+  .editpanel .added{margin:6px 0 0;padding:0;list-style:none}
+  .editpanel .added li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .editpanel textarea{width:100%;font:inherit;font-size:12.5px;min-height:62px;border:1px solid var(--line);border-radius:8px;padding:6px;box-sizing:border-box}
+  .xbtn{flex:0 0 auto;margin-left:auto;font:inherit;font-size:12px;padding:3px 9px;border:1px solid #c9d1dc;border-radius:99px;background:#fff;color:#5b6472;cursor:pointer}
+  label.item.off{opacity:.45}
+  label.item.off .t{text-decoration:line-through}
+  label.item.off .xbtn{border-color:var(--navy);color:var(--navy)}
+  @media print{.editpanel,.xbtn{display:none!important}}
 </style>
 
 </head>
@@ -161,34 +175,17 @@
 </header>
 
 <div class="wrap">
-
   <section>
-    <h2>진행 일정</h2>
-    <div class="tblwrap"><table>
-      <thead><tr><th>구분</th><th>기한</th></tr></thead>
-      <tbody id="tl"></tbody>
-    </table></div>
-    <div class="first" style="margin-top:12px">회사 담당자께서는 직원분들 자료를 모아 <b id="dueTxt">1월 말</b>까지 사무실로 보내 주세요. 늦게 오면 2월 급여 반영이 어려울 수 있습니다.</div>
-    <p class="hint">간소화 자료는 1월 15일 무렵 열리지만, 병원·학교 등이 자료를 고쳐 올리는 경우가 있어 <b>1월 20일 이후 최종 자료</b>로 내려받는 것이 안전합니다.</p>
-  </section>
-
-  <section>
-    <h2>2026년 귀속부터 달라진 점</h2>
-    <div class="kv"><span>신용카드 공제 한도 — 20세 이하 자녀(손자녀 포함) 수에 따라 늘어남</span><span>최대 400만원</span></div>
-    <div class="kv"><span>초등 1~2학년(9세 미만) 예체능 학원·체육시설 수강료 교육비 공제</span><span>신설</span></div>
-    <div class="kv"><span>수영장·헬스장 이용료 신용카드 30% 공제 (총급여 7천만원 이하)</span><span>2025. 7. 1. 이후분</span></div>
-    <div class="kv"><span>월세 세액공제 — 다른 시·군·구에 따로 사는 배우자도 추가 공제</span><span>신설</span></div>
-    <div class="kv"><span>월세 — 기본공제 자녀 3명 이상이면 전용 100㎡ 이하까지 인정</span><span>확대</span></div>
-    <div class="kv"><span>결혼 세액공제 50만원 — 2026. 12. 31.까지 혼인신고분이 마지막</span><span>올해까지</span></div>
+    <h2>한눈에 보기</h2>
+    <div class="kv"><span style="white-space:nowrap">사무실 제출 마감</span><span><b id="dueTxt">1월 말</b></span></div>
+    <div class="kv"><span style="white-space:nowrap">보낼 것</span><span>근로자별 간소화 PDF + 해당 서류</span></div>
+    <div class="kv"><span style="white-space:nowrap">보낼 곳</span><span style="text-align:right">nooae1385@daum.net<br>팩스 051-314-1386</span></div>
+    <p class="hint" style="margin-top:8px">회사 담당자께서는 직원분들 자료를 근로자별로 모아 마감일까지 보내 주세요. 늦으면 2월 급여 반영이 어려울 수 있습니다. 직원분들께는 이 페이지 주소를 그대로 전달하시면 됩니다.</p>
   </section>
 
   <section id="list">
     <h2>사무실로 보내 주실 서류</h2>
-    <div class="box" style="background:#fff8e1;border:1px solid #f0d9a8">
-      <b>근로자분들께 미리 말씀드립니다</b><br>
-      저희 사무실은 회사를 대신하여 연말정산 <b>계산과 신고를 대행</b>하고 있습니다. 부양가족의 소득 요건이나 중복 공제 여부, 주택·월세 요건 등 <b>공제 대상에 해당하는지에 대한 판단과 제출 자료의 정확성은 근로자 본인께서 확인해 주셔야 하는 부분</b>이라는 점 양해 부탁드립니다.<br>
-      정산은 보내 주신 자료를 기준으로 진행하며, <b>자료가 제출되지 않은 공제 항목은 저희가 따로 판단하여 반영해 드리기 어렵습니다.</b> 나중에 요건이 맞지 않는 것으로 확인되면 세금과 가산세가 근로자 본인께 추징될 수 있으니, 신고서를 작성하실 때 한 번 더 살펴봐 주시면 감사하겠습니다. 빠뜨린 공제는 5월 종합소득세 신고나 경정청구로 바로잡으실 수 있습니다.
-    </div>
+    <div class="box" style="background:#fff8e1;border:1px solid #f0d9a8">저희 사무실은 연말정산 <b>계산과 신고를 대행</b>합니다. 공제 대상 해당 여부와 자료의 정확성은 근로자 본인께서 확인해 주셔야 하며, <b>제출되지 않은 자료는 반영해 드리기 어렵습니다.</b> 양해 부탁드립니다. (자세한 내용은 아래 "자주 묻는 질문")</div>
     <p class="hint">해당하는 항목을 선택하면 필요한 자료가 추가됩니다. 보내 주신 서류는 <b>사무실에서 보관</b>하고, 나중에 세무서에서 확인 요청이 오면 사무실에서 대응해 드립니다. 원본 대신 사본·사진(PDF)으로 보내 주셔도 됩니다.</p>
     <div class="chips" id="chips">
       <button class="chip" data-g="fam">부양가족·장애인 공제</button>
@@ -292,8 +289,40 @@
   </section>
 
   <section>
+    <h2>서류 보내는 방법</h2>
+    <div class="send">
+      <a href="mailto:nooae1385@daum.net"><span>✉️</span><span><b>이메일</b><br>nooae1385@daum.net</span></a>
+      <div><span>📠</span><span><b>팩스</b><br>051-314-1386</span></div>
+      <div><span>📮</span><span><b>우편 (등기·택배)</b><br>(47821) 부산 동래구 충렬대로 84, 803호 (온천동, 영남빌딩)</span></div>
+      <a href="tel:0513141384"><span>☎️</span><span><b>전화 문의</b><br>051-314-1384~5</span></a>
+    </div>
+    <div class="box">자료가 다 모이지 않았어도 준비된 근로자부터 먼저 보내 주세요. 빠진 자료는 담당자가 확인해서 다시 안내드립니다.</div>
+  </section>
+
+  <section>
+    <h2>진행 일정</h2>
+    <div class="tblwrap"><table>
+      <thead><tr><th>구분</th><th>기한</th></tr></thead>
+      <tbody id="tl"></tbody>
+    </table></div>
+    <p class="hint">간소화 자료는 1월 15일 무렵 열리지만, 병원·학교 등이 자료를 고쳐 올리는 경우가 있어 <b>1월 20일 이후 최종 자료</b>로 내려받는 것이 안전합니다.</p>
+  </section>
+
+  <section>
     <h2>공제 항목 안내</h2>
     <p class="hint">제목을 누르면 내용이 펼쳐집니다. 2026년 귀속 현행 법령 기준입니다.</p>
+
+    <details>
+      <summary>2026년 귀속부터 달라진 점</summary>
+      <div class="body">
+    <div class="kv"><span>신용카드 공제 한도 — 20세 이하 자녀(손자녀 포함) 수에 따라 늘어남</span><span>최대 400만원</span></div>
+    <div class="kv"><span>초등 1~2학년(9세 미만) 예체능 학원·체육시설 수강료 교육비 공제</span><span>신설</span></div>
+    <div class="kv"><span>수영장·헬스장 이용료 신용카드 30% 공제 (총급여 7천만원 이하)</span><span>2025. 7. 1. 이후분</span></div>
+    <div class="kv"><span>월세 세액공제 — 다른 시·군·구에 따로 사는 배우자도 추가 공제</span><span>신설</span></div>
+    <div class="kv"><span>월세 — 기본공제 자녀 3명 이상이면 전용 100㎡ 이하까지 인정</span><span>확대</span></div>
+    <div class="kv"><span>결혼 세액공제 50만원 — 2026. 12. 31.까지 혼인신고분이 마지막</span><span>올해까지</span></div>
+      </div>
+    </details>
 
     <details>
       <summary>부양가족 (기본공제) 나이 · 소득 기준</summary>
@@ -459,6 +488,8 @@
     <details>
       <summary>자주 묻는 질문</summary>
       <div class="body faq">
+        <b>Q. 사무실은 어디까지 해 주시나요?</b>
+        <p>저희 사무실은 회사를 대신하여 연말정산 계산과 신고를 대행하고 있습니다. 부양가족의 소득 요건이나 중복 공제 여부, 주택·월세 요건 등 공제 대상에 해당하는지에 대한 판단과 제출 자료의 정확성은 근로자 본인께서 확인해 주셔야 하는 부분이라는 점 양해 부탁드립니다. 정산은 보내 주신 자료를 기준으로 진행하며, 자료가 제출되지 않은 공제 항목은 따로 판단하여 반영해 드리기 어렵습니다. 나중에 요건이 맞지 않는 것으로 확인되면 세금과 가산세가 근로자 본인께 추징될 수 있으니, 신고서를 작성하실 때 한 번 더 살펴봐 주시면 감사하겠습니다.</p>
         <b>Q. 맞벌이 부부는 누가 공제받는 게 유리한가요?</b>
         <p>의료비는 총급여가 낮은 쪽이 3% 문턱을 넘기 쉽고, 신용카드도 총급여가 낮은 쪽으로 모으면 공제가 커지는 경우가 많습니다. 부양가족은 세율이 높은(급여가 많은) 쪽이 유리한 편입니다. 다만 한 사람만 받을 수 있으니 서류를 보내실 때 말씀해 주세요.</p>
         <b>Q. 연말정산 때 빠뜨린 공제가 있어요.</b>
@@ -479,18 +510,6 @@
       </div></div>
     </details>
   </section>
-
-  <section>
-    <h2>서류 보내는 방법</h2>
-    <div class="send">
-      <a href="mailto:nooae1385@daum.net"><span>✉️</span><span><b>이메일</b><br>nooae1385@daum.net</span></a>
-      <div><span>📠</span><span><b>팩스</b><br>051-314-1386</span></div>
-      <div><span>📮</span><span><b>우편 (등기·택배)</b><br>(47821) 부산 동래구 충렬대로 84, 803호 (온천동, 영남빌딩)</span></div>
-      <a href="tel:0513141384"><span>☎️</span><span><b>전화 문의</b><br>051-314-1384~5</span></a>
-    </div>
-    <div class="box">자료가 다 모이지 않았어도 준비된 근로자부터 먼저 보내 주세요. 빠진 자료는 담당자가 확인해서 다시 안내드립니다.</div>
-  </section>
-
 </div>
 
 <div class="wrap navwrap">
@@ -540,8 +559,88 @@ function store(KEY){
   s.save = function(){ try { var o = {}; for (var k in s) if (k !== "save") o[k] = s[k]; localStorage.setItem(KEY, JSON.stringify(o)); } catch(e) {} };
   return s;
 }
+// ===== 맞춤 목록: 사무실이 서류를 넣고 빼서 링크로 보내는 기능 =====
+// 사무실 편집: 주소 끝에 #edit  /  거래처용 링크: 주소 끝에 #c=...
+function b64e(s){ return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); }
+function b64d(s){ s = s.replace(/-/g,"+").replace(/_/g,"/"); while (s.length % 4) s += "="; return decodeURIComponent(escape(atob(s))); }
+function hashParams(){ var o = {}; location.hash.replace(/^#/, "").split("&").forEach(function(p){ if (!p) return; var i = p.indexOf("="); o[i < 0 ? p : p.slice(0, i)] = i < 0 ? true : p.slice(i + 1); }); return o; }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function customize(st){
+  var hp = hashParams(), cfg = {n:"", h:[], a:[]};
+  if (hp.c) { try { var j = JSON.parse(b64d(hp.c)); cfg.n = j.n || ""; cfg.h = j.h || []; cfg.a = j.a || []; } catch(e) {} }
+  var edit = !!hp.edit, list = document.getElementById("list");
+  var common = list.querySelector('.group[data-group="common"]');
+  var tag = (cfg.n + "|" + JSON.stringify(cfg.a)).split("").reduce(function(h, c){ return (h * 31 + c.charCodeAt(0)) >>> 0; }, 7).toString(36);
+  // 추가 서류 묶음
+  var grp = document.createElement("div"); grp.className = "group on"; grp.dataset.group = "common"; grp.id = "custGroup";
+  function drawAdded(){
+    grp.innerHTML = cfg.a.length ? "<h3>사무실에서 추가로 요청드리는 서류<span class='tag must'>필수</span></h3>" + cfg.a.map(function(x, i){
+      return "<label class='item'><input type='checkbox' data-id='u" + tag + "_" + i + "'><span><span class='t'>" + esc(x[0]) + "</span>" + (x[1] ? "<span class='d'>" + esc(x[1]) + "</span>" : "") + "</span></label>";
+    }).join("") : "";
+  }
+  drawAdded(); common.parentNode.insertBefore(grp, common.nextSibling);
+  // 기본 항목 빼기
+  function applyHidden(){
+    list.querySelectorAll("label.item input[data-id]").forEach(function(b){
+      var lab = b.closest("label.item"), off = cfg.h.indexOf(b.dataset.id) > -1;
+      if (edit) lab.classList.toggle("off", off); else if (off) lab.remove();
+    });
+    if (!edit) list.querySelectorAll(".group").forEach(function(g){
+      if (g.id === "custGroup" || g.dataset.group === "common") return;
+      if (!g.querySelector("label.item")) { g.remove(); var c = list.querySelector('.chip[data-g="' + g.dataset.group + '"]'); if (c) c.remove(); }
+    });
+  }
+  // 거래처 화면 안내
+  if (!edit && (cfg.n || cfg.a.length || cfg.h.length)) {
+    var bn = document.createElement("div"); bn.className = "cust-banner";
+    bn.innerHTML = (cfg.n ? "<b>" + esc(cfg.n) + "</b> 님께 " : "") + "사무실에서 맞춤으로 정리해 드린 서류 목록입니다. 필요 없는 항목은 빼고, 추가로 필요한 서류를 넣어 두었습니다.";
+    list.insertBefore(bn, list.querySelector("h2").nextSibling);
+  }
+  if (!edit) { applyHidden(); return; }
+  // ===== 사무실 편집 화면 =====
+  var p = document.createElement("div"); p.className = "editpanel";
+  p.innerHTML = "<h3>사무실 편집 화면 (거래처에는 보이지 않습니다)</h3>"
+    + "<p class='hint' style='margin:0'>① 아래 서류 목록에서 필요 없는 항목은 <b>빼기</b>를 누르고 ② 추가할 서류를 적은 뒤 ③ <b>링크 만들기</b>를 눌러 복사한 주소를 카톡으로 보내세요. 모든 선택 항목을 펼쳐 두었습니다.</p>"
+    + "<div class='row'><input type='text' id='cName' placeholder='거래처명 (예: ○○상사) — 비워도 됩니다'></div>"
+    + "<div class='row'><input type='text' id='cT' placeholder='추가할 서류명 (예: 2026년 차량 리스계약서)'><input type='text' id='cD' placeholder='설명 (선택)'><button class='btn' id='cAdd'>추가</button></div>"
+    + "<ul class='added' id='cList'></ul>"
+    + "<div class='row'><button class='btn' id='cMake' style='background:var(--navy);color:#fff'>링크 만들기 · 복사</button><button class='btn' id='cClear'>처음 상태로</button></div>"
+    + "<textarea id='cOut' readonly placeholder='여기에 거래처용 주소가 만들어집니다'></textarea>";
+  list.insertBefore(p, list.querySelector("h2").nextSibling);
+  var nm = p.querySelector("#cName"); nm.value = cfg.n;
+  function drawList(){
+    p.querySelector("#cList").innerHTML = cfg.a.map(function(x, i){ return "<li><span><b>" + esc(x[0]) + "</b>" + (x[1] ? " — " + esc(x[1]) : "") + "</span><button class='xbtn' data-i='" + i + "'>삭제</button></li>"; }).join("");
+    p.querySelectorAll("#cList .xbtn").forEach(function(b){ b.onclick = function(){ cfg.a.splice(+b.dataset.i, 1); drawList(); drawAdded(); }; });
+  }
+  drawList();
+  p.querySelector("#cAdd").onclick = function(){ var t = p.querySelector("#cT").value.trim(); if (!t) return; cfg.a.push([t, p.querySelector("#cD").value.trim()]); p.querySelector("#cT").value = ""; p.querySelector("#cD").value = ""; drawList(); drawAdded(); };
+  p.querySelector("#cT").addEventListener("keydown", function(e){ if (e.key === "Enter") p.querySelector("#cAdd").click(); });
+  p.querySelector("#cClear").onclick = function(){ cfg = {n:"", h:[], a:[]}; nm.value = ""; drawList(); drawAdded(); applyHidden(); p.querySelector("#cOut").value = ""; };
+  p.querySelector("#cMake").onclick = function(){
+    cfg.n = nm.value.trim();
+    var url = location.href.split("#")[0] + "#c=" + b64e(JSON.stringify(cfg));
+    var o = p.querySelector("#cOut"); o.value = url; o.select();
+    var me = this; function done(){ me.textContent = "복사했습니다 ✓"; setTimeout(function(){ me.textContent = "링크 만들기 · 복사"; }, 1800); }
+    function fallback(){ try { document.execCommand("copy"); done(); } catch(e) {} }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fallback); else fallback();
+  };
+  list.querySelectorAll("label.item input[data-id]").forEach(function(b){
+    if (b.closest("#custGroup")) return;
+    var x = document.createElement("button"); x.className = "xbtn"; x.type = "button"; x.textContent = "빼기";
+    x.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); var id = b.dataset.id, i = cfg.h.indexOf(id); if (i > -1) cfg.h.splice(i, 1); else cfg.h.push(id); x.textContent = i > -1 ? "빼기" : "되살리기"; applyHidden(); });
+    if (cfg.h.indexOf(b.dataset.id) > -1) x.textContent = "되살리기";
+    b.closest("label.item").appendChild(x);
+  });
+  list.querySelectorAll(".group").forEach(function(g){ g.classList.add("on"); });
+  st.groups = list.querySelectorAll(".chip").length ? Array.prototype.map.call(list.querySelectorAll(".chip"), function(c){ return c.dataset.g; }) : st.groups;
+  st.save = function(){};   // 편집 화면에서는 체크 상태를 저장하지 않음
+  applyHidden();
+}
+window.addEventListener("hashchange", function(){ location.reload(); });
+
 function initChecklist(st){
   st.checks = st.checks || {}; st.groups = st.groups || [];
+  customize(st);
   var chips = document.querySelectorAll(".chip");
   function update(){
     var total = 0, done = 0;
