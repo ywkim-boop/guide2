@@ -114,11 +114,18 @@
     nav.tabs,.chips,.btns,.hint,.progress{display:none!important}
     section{box-shadow:none;border:1px solid var(--line);break-inside:avoid}
   }
+  /* 상단 인쇄 버튼 */
+  header{position:relative}
+  .pbtn{position:absolute;top:14px;right:14px;font:inherit;font-size:13px;font-weight:700;padding:6px 12px;border:1px solid rgba(255,255,255,.7);border-radius:99px;background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
+  .pbtn:hover{background:rgba(255,255,255,.25)}
+  header .firm{padding-right:96px}
+  @media print{.pbtn{display:none!important}}
 </style>
 </head>
 <body>
 
 <header>
+  <button class="pbtn" type="button" onclick="window.print()">인쇄 / PDF</button>
   <div class="firm">해인세무회계 · 세무사 김윤완</div>
   <h1>양도·증여·상속세 간편계산</h1>
   <p>금액을 넣으면 예상 세액을 바로 계산합니다. 상담 전 대략적인 규모를 확인하는 참고용입니다.</p>
@@ -559,5 +566,6 @@ var RATE_GIFT = [[1e8,.1,0],[5e8,.2,1e7],[1e9,.3,6e7],[3e9,.4,1.6e8],[Infinity,.
   wire(["sGross","sFin","sDebt","sFuneral","sBong","sPrior","sPriorDed","sPriorTax","sSpAmt","sHouse"], ["sSpouse","sKids","sMinors","sParents","sElder","sCohab"], calc);
 })();
 </script>
+<script>window.addEventListener("beforeprint", function(){ document.querySelectorAll("details").forEach(function(d){ d.setAttribute("open",""); }); });</script>
 </body>
 </html>

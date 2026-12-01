@@ -113,11 +113,18 @@
     nav.tabs,.chips,.btns,.hint,.progress{display:none!important}
     section{box-shadow:none;border:1px solid var(--line);break-inside:avoid}
   }
+  /* 상단 인쇄 버튼 */
+  header{position:relative}
+  .pbtn{position:absolute;top:14px;right:14px;font:inherit;font-size:13px;font-weight:700;padding:6px 12px;border:1px solid rgba(255,255,255,.7);border-radius:99px;background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
+  .pbtn:hover{background:rgba(255,255,255,.25)}
+  header .firm{padding-right:96px}
+  @media print{.pbtn{display:none!important}}
 </style>
 </head>
 <body>
 
 <header>
+  <button class="pbtn" type="button" onclick="window.print()">인쇄 / PDF</button>
   <div class="firm">해인세무회계 · 세무사 김윤완</div>
   <h1>양도소득세 안내</h1>
   <p>상황에 맞는 서류를 확인하시고, 준비하신 서류는 체크해 두세요.</p>
@@ -545,5 +552,6 @@ function rowsHtml(rows){
   calc();
 })();
 </script>
+<script>window.addEventListener("beforeprint", function(){ document.querySelectorAll("details").forEach(function(d){ d.setAttribute("open",""); }); });</script>
 </body>
 </html>
