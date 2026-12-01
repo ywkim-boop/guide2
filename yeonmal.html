@@ -666,11 +666,11 @@ function initChecklist(st){
   // 2026년 귀속 기준 (법령 수치가 귀속연도별로 고정되어 있어 연도는 고정)
   var Y = 2026;
   function lastFri(y, m){ var d = new Date(y, m + 1, 0); while (d.getDay() !== 5) d.setDate(d.getDate() - 1); return d; }
-  var due = shift(lastFri(Y + 1, 0));
+  var due = shift(new Date(Y + 1, 0, 27));
   document.getElementById("dueTxt").textContent = fmt(due);
   var rows = [
     {t:"국세청 간소화 자료 조회 시작", sub:"국세청 일정 (매년 1월 15일 무렵)", base:new Date(Y + 1, 0, 15), noshift:true},
-    {t:"사무실 서류 제출 마감", sub:"근로자별 서류를 모아 보내 주세요", base:lastFri(Y + 1, 0), main:true},
+    {t:"사무실 서류 제출 마감", sub:"근로자별 서류를 모아 보내 주세요", base:new Date(Y + 1, 0, 27), main:true},
     {t:"2월분 급여에 정산 반영", sub:"환급 또는 추가 징수 · 10만원 초과 시 2~4월 분납 가능 (소득세법 §137)", base:new Date(Y + 1, 1, 28)},
     {t:"원천세 신고·납부 · 근로소득 지급명세서 제출", sub:"사무실에서 처리 (소득세법 §164)", base:new Date(Y + 1, 2, 10)}
   ];
